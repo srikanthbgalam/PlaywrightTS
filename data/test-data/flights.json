@@ -1,0 +1,16 @@
+{
+  "domesticFlight": {
+    "from": {
+      "name": "Bengaluru",
+      "code": "BLR"
+    },
+    "to": {
+      "name": "Delhi",
+      "code": "DEL"
+    },
+    "adults": 1,
+    "children": 0,
+    "infants": 0,
+    "travelClass": "Economy"
+  }
+}
